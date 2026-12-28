@@ -15,8 +15,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "HyperCore",
-            url: "https://public.releases.juspay.in/release/ios/hyper-core/1.0.7/HyperCore.zip",
-            checksum: "9688b1e6989b400f1379ace352ce5312930bb9859ef4569d99d9e262ef8dd832"
+            url: "https://public.releases.juspay.in/release/ios/hyper-core/1.0.8/HyperCore.zip",
+            checksum: "fe4410bb0f61ae33f3fddd1161f0a6b281845465660bb0facdffc6af490975f8"
         )
     ]
 )
